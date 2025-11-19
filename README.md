@@ -39,10 +39,15 @@ Explore operational efficiency using VTAT & CTAT
 🔍 Key Insights
 
 ✔ Completed rides show a pattern based on vehicle type and time of day
+
 ✔ Higher CTAT often led to incomplete or cancelled bookings
+
 ✔ Bike and Auto rides dominate short-distance bookings
+
 ✔ No Driver Found cases increase during peak hours
+
 ✔ UPI remains the most preferred payment method
+
 ✔ Ratings correlate with ride distance and overall experience
 
 
